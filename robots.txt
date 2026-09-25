@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nycsri.github.io/sitemap.xml
